@@ -83,7 +83,7 @@ UK law already presumes the date and integrity of a record carrying a qualified 
 
 The next test is the signer. Give people the same agent work twice: once as a long report, and once as the bundle with its short named list, with faults planted both inside and outside the list. Do they catch more, or only sign faster?
 
-Everything is released with this essay: the technical record (Part II), sealed plans, code, hashes and data. [LINK TO PART II] We want partners with real agent logs, and real people setting standards.
+The technical record (Part II), sealed plans, code, hashes and the verifier are released with this essay: https://github.com/rdubar/trust-machine. The run data follows. We want partners with real agent logs, and real people setting standards.
 
 ## This essay as a test case
 
