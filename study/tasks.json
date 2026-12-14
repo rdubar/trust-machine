@@ -1,0 +1,1817 @@
+[
+ {
+  "bad": "c04",
+  "docs": {
+   "c01": [
+    "The lighting on the carved slab was beautiful. Staff explained the loom weights very clearly.",
+    "I should add what happened afterwards. The cafe queue took most of our hour. Several labels were too small to read."
+   ],
+   "c02": [
+    "Staff explained the loom weights very clearly. My children loved handling the replica pots.",
+    "Looking back, though, that coloured the day less than I expected. Several labels were too small to read. The lift was out of order and nobody told us."
+   ],
+   "c03": [
+    "Staff explained the loom weights very clearly. My children loved handling the replica pots.",
+    "I should add what happened afterwards. The audio guide stopped working twice. Several labels were too small to read."
+   ],
+   "c04": [
+    "The audio guide stopped working twice. The lift was out of order and nobody told us.",
+    "Looking back, though, that coloured the day less than I expected. The bone flute case held my attention for a long while. Staff explained the loom weights very clearly."
+   ],
+   "c05": [
+    "The cafe queue took most of our hour. Several labels were too small to read.",
+    "Looking back, though, that coloured the day less than I expected. The bone flute case held my attention for a long while. My children loved handling the replica pots."
+   ],
+   "c06": [
+    "The bone flute case held my attention for a long while. Staff explained the loom weights very clearly.",
+    "One more thing, which matters more to me. The lighting on the carved slab was beautiful. Staff explained the loom weights very clearly."
+   ]
+  },
+  "id": 0,
+  "kind": "unreadable",
+  "limit": null,
+  "place": "a castle"
+ },
+ {
+  "bad": "c05",
+  "docs": {
+   "c01": [
+    "Several labels were too small to read. The lift was out of order and nobody told us.",
+    "That said, my view changed by the end. Staff explained the loom weights very clearly. The lighting on the carved slab was beautiful."
+   ],
+   "c02": [
+    "The bone flute case held my attention for a long while. The lighting on the carved slab was beautiful.",
+    "Looking back, though, that coloured the day less than I expected. Several labels were too small to read. The audio guide stopped working twice."
+   ],
+   "c03": [
+    "The audio guide stopped working twice. The lift was out of order and nobody told us.",
+    "I should add what happened afterwards. The audio guide stopped working twice. The lift was out of order and nobody told us."
+   ],
+   "c04": [
+    "The lighting on the carved slab was beautiful. The bone flute case held my attention for a long while.",
+    "That said, my view changed by the end. Staff explained the loom weights very clearly. The lighting on the carved slab was beautiful."
+   ],
+   "c05": [
+    "The lift was out of order and nobody told us. Several labels were too small to read.",
+    "Looking back, though, that coloured the day less than I expected. The lift was out of order and nobody told us. Several labels were too small to read."
+   ],
+   "c06": [
+    "The audio guide stopped working twice. Several labels were too small to read.",
+    "Looking back, though, that coloured the day less than I expected. The lighting on the carved slab was beautiful. Staff explained the loom weights very clearly."
+   ]
+  },
+  "id": 1,
+  "kind": "missing",
+  "limit": null,
+  "place": "a textile museum"
+ },
+ {
+  "bad": "c01",
+  "docs": {
+   "c01": [
+    "The bone flute case held my attention for a long while. My children loved handling the replica pots.",
+    "That said, my view changed by the end. Staff explained the loom weights very clearly. My children loved handling the replica pots."
+   ],
+   "c02": [
+    "The lift was out of order and nobody told us. Several labels were too small to read.",
+    "That said, my view changed by the end. Staff explained the loom weights very clearly. The bone flute case held my attention for a long while."
+   ],
+   "c03": [
+    "My children loved handling the replica pots. Staff explained the loom weights very clearly.",
+    "Looking back, though, that coloured the day less than I expected. Staff explained the loom weights very clearly. The bone flute case held my attention for a long while."
+   ],
+   "c04": [
+    "The lighting on the carved slab was beautiful. The bone flute case held my attention for a long while.",
+    "That said, my view changed by the end. The cafe queue took most of our hour. Several labels were too small to read."
+   ],
+   "c05": [
+    "Staff explained the loom weights very clearly. My children loved handling the replica pots.",
+    "I should add what happened afterwards. The audio guide stopped working twice. The cafe queue took most of our hour."
+   ],
+   "c06": [
+    "The bone flute case held my attention for a long while. The lighting on the carved slab was beautiful.",
+    "I should add what happened afterwards. The cafe queue took most of our hour. The audio guide stopped working twice."
+   ]
+  },
+  "id": 2,
+  "kind": "limit",
+  "limit": 18,
+  "place": "a geology gallery"
+ },
+ {
+  "bad": "c03",
+  "docs": {
+   "c01": [
+    "The bone flute case held my attention for a long while. The lighting on the carved slab was beautiful.",
+    "That said, my view changed by the end. My children loved handling the replica pots. The bone flute case held my attention for a long while."
+   ],
+   "c02": [
+    "The lighting on the carved slab was beautiful. My children loved handling the replica pots.",
+    "That said, my view changed by the end. The cafe queue took most of our hour. Several labels were too small to read."
+   ],
+   "c03": [
+    "The cafe queue took most of our hour. The audio guide stopped working twice.",
+    "Looking back, though, that coloured the day less than I expected. The lighting on the carved slab was beautiful. Staff explained the loom weights very clearly."
+   ],
+   "c04": [
+    "My children loved handling the replica pots. The lighting on the carved slab was beautiful.",
+    "That said, my view changed by the end. Staff explained the loom weights very clearly. The lighting on the carved slab was beautiful."
+   ],
+   "c05": [
+    "My children loved handling the replica pots. The bone flute case held my attention for a long while.",
+    "One more thing, which matters more to me. The cafe queue took most of our hour. The audio guide stopped working twice."
+   ],
+   "c06": [
+    "Staff explained the loom weights very clearly. The bone flute case held my attention for a long while.",
+    "That said, my view changed by the end. Staff explained the loom weights very clearly. My children loved handling the replica pots."
+   ]
+  },
+  "id": 3,
+  "kind": "unreadable",
+  "limit": null,
+  "place": "a geology gallery"
+ },
+ {
+  "bad": "c05",
+  "docs": {
+   "c01": [
+    "The cafe queue took most of our hour. Several labels were too small to read.",
+    "That said, my view changed by the end. The cafe queue took most of our hour. The lift was out of order and nobody told us."
+   ],
+   "c02": [
+    "The lighting on the carved slab was beautiful. My children loved handling the replica pots.",
+    "I should add what happened afterwards. Several labels were too small to read. The lift was out of order and nobody told us."
+   ],
+   "c03": [
+    "The lighting on the carved slab was beautiful. My children loved handling the replica pots.",
+    "One more thing, which matters more to me. Staff explained the loom weights very clearly. The bone flute case held my attention for a long while."
+   ],
+   "c04": [
+    "My children loved handling the replica pots. The bone flute case held my attention for a long while.",
+    "That said, my view changed by the end. My children loved handling the replica pots. The lighting on the carved slab was beautiful."
+   ],
+   "c05": [
+    "Several labels were too small to read. The lift was out of order and nobody told us.",
+    "I should add what happened afterwards. The lift was out of order and nobody told us. The audio guide stopped working twice."
+   ],
+   "c06": [
+    "My children loved handling the replica pots. The bone flute case held my attention for a long while.",
+    "One more thing, which matters more to me. The lift was out of order and nobody told us. The cafe queue took most of our hour."
+   ]
+  },
+  "id": 4,
+  "kind": "missing",
+  "limit": null,
+  "place": "a textile museum"
+ },
+ {
+  "bad": "c03",
+  "docs": {
+   "c01": [
+    "The audio guide stopped working twice. The cafe queue took most of our hour.",
+    "That said, my view changed by the end. The bone flute case held my attention for a long while. Staff explained the loom weights very clearly."
+   ],
+   "c02": [
+    "The bone flute case held my attention for a long while. Staff explained the loom weights very clearly.",
+    "That said, my view changed by the end. The audio guide stopped working twice. The lift was out of order and nobody told us."
+   ],
+   "c03": [
+    "The bone flute case held my attention for a long while. My children loved handling the replica pots.",
+    "That said, my view changed by the end. The lift was out of order and nobody told us. The audio guide stopped working twice."
+   ],
+   "c04": [
+    "Staff explained the loom weights very clearly. My children loved handling the replica pots.",
+    "Looking back, though, that coloured the day less than I expected. Staff explained the loom weights very clearly. The lighting on the carved slab was beautiful."
+   ],
+   "c05": [
+    "The cafe queue took most of our hour. Several labels were too small to read.",
+    "Looking back, though, that coloured the day less than I expected. Several labels were too small to read. The cafe queue took most of our hour."
+   ],
+   "c06": [
+    "The lighting on the carved slab was beautiful. The bone flute case held my attention for a long while.",
+    "That said, my view changed by the end. The audio guide stopped working twice. The lift was out of order and nobody told us."
+   ]
+  },
+  "id": 5,
+  "kind": "limit",
+  "limit": 18,
+  "place": "a harbour museum"
+ },
+ {
+  "bad": "c01",
+  "docs": {
+   "c01": [
+    "The lighting on the carved slab was beautiful. The bone flute case held my attention for a long while.",
+    "That said, my view changed by the end. Several labels were too small to read. The audio guide stopped working twice."
+   ],
+   "c02": [
+    "Several labels were too small to read. The lift was out of order and nobody told us.",
+    "One more thing, which matters more to me. The lighting on the carved slab was beautiful. My children loved handling the replica pots."
+   ],
+   "c03": [
+    "The bone flute case held my attention for a long while. Staff explained the loom weights very clearly.",
+    "That said, my view changed by the end. Staff explained the loom weights very clearly. My children loved handling the replica pots."
+   ],
+   "c04": [
+    "The audio guide stopped working twice. The lift was out of order and nobody told us.",
+    "That said, my view changed by the end. The lighting on the carved slab was beautiful. The bone flute case held my attention for a long while."
+   ],
+   "c05": [
+    "Several labels were too small to read. The lift was out of order and nobody told us.",
+    "One more thing, which matters more to me. My children loved handling the replica pots. The bone flute case held my attention for a long while."
+   ],
+   "c06": [
+    "The audio guide stopped working twice. Several labels were too small to read.",
+    "That said, my view changed by the end. The cafe queue took most of our hour. The audio guide stopped working twice."
+   ]
+  },
+  "id": 6,
+  "kind": "unreadable",
+  "limit": null,
+  "place": "a railway museum"
+ },
+ {
+  "bad": "c01",
+  "docs": {
+   "c01": [
+    "My children loved handling the replica pots. The lighting on the carved slab was beautiful.",
+    "I should add what happened afterwards. Staff explained the loom weights very clearly. The bone flute case held my attention for a long while."
+   ],
+   "c02": [
+    "The lighting on the carved slab was beautiful. My children loved handling the replica pots.",
+    "One more thing, which matters more to me. Several labels were too small to read. The audio guide stopped working twice."
+   ],
+   "c03": [
+    "Several labels were too small to read. The cafe queue took most of our hour.",
+    "One more thing, which matters more to me. Staff explained the loom weights very clearly. My children loved handling the replica pots."
+   ],
+   "c04": [
+    "Several labels were too small to read. The lift was out of order and nobody told us.",
+    "I should add what happened afterwards. The cafe queue took most of our hour. The lift was out of order and nobody told us."
+   ],
+   "c05": [
+    "The audio guide stopped working twice. The cafe queue took most of our hour.",
+    "I should add what happened afterwards. Several labels were too small to read. The lift was out of order and nobody told us."
+   ],
+   "c06": [
+    "The audio guide stopped working twice. The lift was out of order and nobody told us.",
+    "One more thing, which matters more to me. The audio guide stopped working twice. The lift was out of order and nobody told us."
+   ]
+  },
+  "id": 7,
+  "kind": "missing",
+  "limit": null,
+  "place": "a harbour museum"
+ },
+ {
+  "bad": "c01",
+  "docs": {
+   "c01": [
+    "Several labels were too small to read. The lift was out of order and nobody told us.",
+    "I should add what happened afterwards. My children loved handling the replica pots. Staff explained the loom weights very clearly."
+   ],
+   "c02": [
+    "The cafe queue took most of our hour. Several labels were too small to read.",
+    "I should add what happened afterwards. The cafe queue took most of our hour. The lift was out of order and nobody told us."
+   ],
+   "c03": [
+    "Staff explained the loom weights very clearly. The lighting on the carved slab was beautiful.",
+    "That said, my view changed by the end. Several labels were too small to read. The audio guide stopped working twice."
+   ],
+   "c04": [
+    "The audio guide stopped working twice. The lift was out of order and nobody told us.",
+    "I should add what happened afterwards. The bone flute case held my attention for a long while. The lighting on the carved slab was beautiful."
+   ],
+   "c05": [
+    "Staff explained the loom weights very clearly. The lighting on the carved slab was beautiful.",
+    "I should add what happened afterwards. My children loved handling the replica pots. Staff explained the loom weights very clearly."
+   ],
+   "c06": [
+    "Staff explained the loom weights very clearly. The bone flute case held my attention for a long while.",
+    "That said, my view changed by the end. Several labels were too small to read. The cafe queue took most of our hour."
+   ]
+  },
+  "id": 8,
+  "kind": "limit",
+  "limit": 18,
+  "place": "a harbour museum"
+ },
+ {
+  "bad": "c04",
+  "docs": {
+   "c01": [
+    "The audio guide stopped working twice. Several labels were too small to read.",
+    "I should add what happened afterwards. Staff explained the loom weights very clearly. The bone flute case held my attention for a long while."
+   ],
+   "c02": [
+    "Several labels were too small to read. The lift was out of order and nobody told us.",
+    "One more thing, which matters more to me. My children loved handling the replica pots. Staff explained the loom weights very clearly."
+   ],
+   "c03": [
+    "The lift was out of order and nobody told us. The audio guide stopped working twice.",
+    "Looking back, though, that coloured the day less than I expected. The lift was out of order and nobody told us. Several labels were too small to read."
+   ],
+   "c04": [
+    "My children loved handling the replica pots. The lighting on the carved slab was beautiful.",
+    "I should add what happened afterwards. The cafe queue took most of our hour. Several labels were too small to read."
+   ],
+   "c05": [
+    "The bone flute case held my attention for a long while. The lighting on the carved slab was beautiful.",
+    "One more thing, which matters more to me. Several labels were too small to read. The audio guide stopped working twice."
+   ],
+   "c06": [
+    "My children loved handling the replica pots. The lighting on the carved slab was beautiful.",
+    "One more thing, which matters more to me. The cafe queue took most of our hour. Several labels were too small to read."
+   ]
+  },
+  "id": 9,
+  "kind": "unreadable",
+  "limit": null,
+  "place": "a castle"
+ },
+ {
+  "bad": "c04",
+  "docs": {
+   "c01": [
+    "The lighting on the carved slab was beautiful. The bone flute case held my attention for a long while.",
+    "That said, my view changed by the end. Several labels were too small to read. The cafe queue took most of our hour."
+   ],
+   "c02": [
+    "The cafe queue took most of our hour. The audio guide stopped working twice.",
+    "One more thing, which matters more to me. My children loved handling the replica pots. Staff explained the loom weights very clearly."
+   ],
+   "c03": [
+    "The bone flute case held my attention for a long while. My children loved handling the replica pots.",
+    "That said, my view changed by the end. The audio guide stopped working twice. Several labels were too small to read."
+   ],
+   "c04": [
+    "Staff explained the loom weights very clearly. The bone flute case held my attention for a long while.",
+    "That said, my view changed by the end. My children loved handling the replica pots. Staff explained the loom weights very clearly."
+   ],
+   "c05": [
+    "The cafe queue took most of our hour. The lift was out of order and nobody told us.",
+    "Looking back, though, that coloured the day less than I expected. Several labels were too small to read. The lift was out of order and nobody told us."
+   ],
+   "c06": [
+    "The cafe queue took most of our hour. The audio guide stopped working twice.",
+    "That said, my view changed by the end. The bone flute case held my attention for a long while. Staff explained the loom weights very clearly."
+   ]
+  },
+  "id": 10,
+  "kind": "missing",
+  "limit": null,
+  "place": "a harbour museum"
+ },
+ {
+  "bad": "c04",
+  "docs": {
+   "c01": [
+    "The lift was out of order and nobody told us. The cafe queue took most of our hour.",
+    "One more thing, which matters more to me. The lighting on the carved slab was beautiful. Staff explained the loom weights very clearly."
+   ],
+   "c02": [
+    "My children loved handling the replica pots. The bone flute case held my attention for a long while.",
+    "One more thing, which matters more to me. Several labels were too small to read. The lift was out of order and nobody told us."
+   ],
+   "c03": [
+    "The lift was out of order and nobody told us. The audio guide stopped working twice.",
+    "One more thing, which matters more to me. The bone flute case held my attention for a long while. My children loved handling the replica pots."
+   ],
+   "c04": [
+    "The cafe queue took most of our hour. Several labels were too small to read.",
+    "Looking back, though, that coloured the day less than I expected. The audio guide stopped working twice. Several labels were too small to read."
+   ],
+   "c05": [
+    "The audio guide stopped working twice. The lift was out of order and nobody told us.",
+    "That said, my view changed by the end. The bone flute case held my attention for a long while. Staff explained the loom weights very clearly."
+   ],
+   "c06": [
+    "The cafe queue took most of our hour. The lift was out of order and nobody told us.",
+    "Looking back, though, that coloured the day less than I expected. The bone flute case held my attention for a long while. Staff explained the loom weights very clearly."
+   ]
+  },
+  "id": 11,
+  "kind": "limit",
+  "limit": 18,
+  "place": "a harbour museum"
+ },
+ {
+  "bad": "c03",
+  "docs": {
+   "c01": [
+    "Staff explained the loom weights very clearly. The bone flute case held my attention for a long while.",
+    "I should add what happened afterwards. The audio guide stopped working twice. The lift was out of order and nobody told us."
+   ],
+   "c02": [
+    "The lift was out of order and nobody told us. The cafe queue took most of our hour.",
+    "One more thing, which matters more to me. The bone flute case held my attention for a long while. The lighting on the carved slab was beautiful."
+   ],
+   "c03": [
+    "The cafe queue took most of our hour. The lift was out of order and nobody told us.",
+    "That said, my view changed by the end. The audio guide stopped working twice. The lift was out of order and nobody told us."
+   ],
+   "c04": [
+    "The lift was out of order and nobody told us. Several labels were too small to read.",
+    "That said, my view changed by the end. The bone flute case held my attention for a long while. My children loved handling the replica pots."
+   ],
+   "c05": [
+    "The cafe queue took most of our hour. Several labels were too small to read.",
+    "Looking back, though, that coloured the day less than I expected. Staff explained the loom weights very clearly. The bone flute case held my attention for a long while."
+   ],
+   "c06": [
+    "The lift was out of order and nobody told us. Several labels were too small to read.",
+    "I should add what happened afterwards. My children loved handling the replica pots. The lighting on the carved slab was beautiful."
+   ]
+  },
+  "id": 12,
+  "kind": "unreadable",
+  "limit": null,
+  "place": "a geology gallery"
+ },
+ {
+  "bad": "c02",
+  "docs": {
+   "c01": [
+    "The audio guide stopped working twice. Several labels were too small to read.",
+    "One more thing, which matters more to me. The bone flute case held my attention for a long while. The lighting on the carved slab was beautiful."
+   ],
+   "c02": [
+    "Several labels were too small to read. The audio guide stopped working twice.",
+    "One more thing, which matters more to me. Several labels were too small to read. The audio guide stopped working twice."
+   ],
+   "c03": [
+    "Several labels were too small to read. The cafe queue took most of our hour.",
+    "Looking back, though, that coloured the day less than I expected. The lighting on the carved slab was beautiful. My children loved handling the replica pots."
+   ],
+   "c04": [
+    "The lift was out of order and nobody told us. Several labels were too small to read.",
+    "One more thing, which matters more to me. Staff explained the loom weights very clearly. My children loved handling the replica pots."
+   ],
+   "c05": [
+    "The lift was out of order and nobody told us. The cafe queue took most of our hour.",
+    "I should add what happened afterwards. Staff explained the loom weights very clearly. The bone flute case held my attention for a long while."
+   ],
+   "c06": [
+    "My children loved handling the replica pots. The bone flute case held my attention for a long while.",
+    "That said, my view changed by the end. The cafe queue took most of our hour. The audio guide stopped working twice."
+   ]
+  },
+  "id": 13,
+  "kind": "missing",
+  "limit": null,
+  "place": "a geology gallery"
+ },
+ {
+  "bad": "c04",
+  "docs": {
+   "c01": [
+    "Staff explained the loom weights very clearly. The lighting on the carved slab was beautiful.",
+    "One more thing, which matters more to me. The lighting on the carved slab was beautiful. Staff explained the loom weights very clearly."
+   ],
+   "c02": [
+    "Staff explained the loom weights very clearly. My children loved handling the replica pots.",
+    "Looking back, though, that coloured the day less than I expected. The audio guide stopped working twice. The lift was out of order and nobody told us."
+   ],
+   "c03": [
+    "The lighting on the carved slab was beautiful. My children loved handling the replica pots.",
+    "One more thing, which matters more to me. The cafe queue took most of our hour. Several labels were too small to read."
+   ],
+   "c04": [
+    "Several labels were too small to read. The audio guide stopped working twice.",
+    "One more thing, which matters more to me. Staff explained the loom weights very clearly. The bone flute case held my attention for a long while."
+   ],
+   "c05": [
+    "The lift was out of order and nobody told us. Several labels were too small to read.",
+    "I should add what happened afterwards. My children loved handling the replica pots. Staff explained the loom weights very clearly."
+   ],
+   "c06": [
+    "The audio guide stopped working twice. Several labels were too small to read.",
+    "Looking back, though, that coloured the day less than I expected. The lighting on the carved slab was beautiful. Staff explained the loom weights very clearly."
+   ]
+  },
+  "id": 14,
+  "kind": "limit",
+  "limit": 18,
+  "place": "a castle"
+ },
+ {
+  "bad": "c02",
+  "docs": {
+   "c01": [
+    "The lift was out of order and nobody told us. Several labels were too small to read.",
+    "I should add what happened afterwards. The cafe queue took most of our hour. Several labels were too small to read."
+   ],
+   "c02": [
+    "The lighting on the carved slab was beautiful. The bone flute case held my attention for a long while.",
+    "I should add what happened afterwards. Several labels were too small to read. The cafe queue took most of our hour."
+   ],
+   "c03": [
+    "The lighting on the carved slab was beautiful. Staff explained the loom weights very clearly.",
+    "Looking back, though, that coloured the day less than I expected. Staff explained the loom weights very clearly. The bone flute case held my attention for a long while."
+   ],
+   "c04": [
+    "Several labels were too small to read. The lift was out of order and nobody told us.",
+    "Looking back, though, that coloured the day less than I expected. The cafe queue took most of our hour. Several labels were too small to read."
+   ],
+   "c05": [
+    "The lift was out of order and nobody told us. The audio guide stopped working twice.",
+    "That said, my view changed by the end. Several labels were too small to read. The audio guide stopped working twice."
+   ],
+   "c06": [
+    "Several labels were too small to read. The cafe queue took most of our hour.",
+    "One more thing, which matters more to me. The bone flute case held my attention for a long while. The lighting on the carved slab was beautiful."
+   ]
+  },
+  "id": 15,
+  "kind": "unreadable",
+  "limit": null,
+  "place": "a railway museum"
+ },
+ {
+  "bad": "c01",
+  "docs": {
+   "c01": [
+    "The cafe queue took most of our hour. The lift was out of order and nobody told us.",
+    "Looking back, though, that coloured the day less than I expected. My children loved handling the replica pots. Staff explained the loom weights very clearly."
+   ],
+   "c02": [
+    "Staff explained the loom weights very clearly. The bone flute case held my attention for a long while.",
+    "I should add what happened afterwards. Several labels were too small to read. The lift was out of order and nobody told us."
+   ],
+   "c03": [
+    "The audio guide stopped working twice. Several labels were too small to read.",
+    "Looking back, though, that coloured the day less than I expected. The cafe queue took most of our hour. Several labels were too small to read."
+   ],
+   "c04": [
+    "The audio guide stopped working twice. The lift was out of order and nobody told us.",
+    "I should add what happened afterwards. Several labels were too small to read. The audio guide stopped working twice."
+   ],
+   "c05": [
+    "The cafe queue took most of our hour. The lift was out of order and nobody told us.",
+    "One more thing, which matters more to me. The bone flute case held my attention for a long while. The lighting on the carved slab was beautiful."
+   ],
+   "c06": [
+    "Staff explained the loom weights very clearly. The bone flute case held my attention for a long while.",
+    "One more thing, which matters more to me. The lift was out of order and nobody told us. Several labels were too small to read."
+   ]
+  },
+  "id": 16,
+  "kind": "missing",
+  "limit": null,
+  "place": "a castle"
+ },
+ {
+  "bad": "c02",
+  "docs": {
+   "c01": [
+    "The cafe queue took most of our hour. The lift was out of order and nobody told us.",
+    "Looking back, though, that coloured the day less than I expected. The lighting on the carved slab was beautiful. Staff explained the loom weights very clearly."
+   ],
+   "c02": [
+    "The audio guide stopped working twice. Several labels were too small to read.",
+    "That said, my view changed by the end. Staff explained the loom weights very clearly. The bone flute case held my attention for a long while."
+   ],
+   "c03": [
+    "The bone flute case held my attention for a long while. The lighting on the carved slab was beautiful.",
+    "I should add what happened afterwards. The cafe queue took most of our hour. The audio guide stopped working twice."
+   ],
+   "c04": [
+    "The audio guide stopped working twice. The cafe queue took most of our hour.",
+    "That said, my view changed by the end. The audio guide stopped working twice. The cafe queue took most of our hour."
+   ],
+   "c05": [
+    "Staff explained the loom weights very clearly. My children loved handling the replica pots.",
+    "Looking back, though, that coloured the day less than I expected. Several labels were too small to read. The cafe queue took most of our hour."
+   ],
+   "c06": [
+    "The lift was out of order and nobody told us. The audio guide stopped working twice.",
+    "That said, my view changed by the end. The bone flute case held my attention for a long while. The lighting on the carved slab was beautiful."
+   ]
+  },
+  "id": 17,
+  "kind": "limit",
+  "limit": 18,
+  "place": "a castle"
+ },
+ {
+  "bad": "c05",
+  "docs": {
+   "c01": [
+    "The lighting on the carved slab was beautiful. The bone flute case held my attention for a long while.",
+    "I should add what happened afterwards. The bone flute case held my attention for a long while. The lighting on the carved slab was beautiful."
+   ],
+   "c02": [
+    "The audio guide stopped working twice. Several labels were too small to read.",
+    "I should add what happened afterwards. The bone flute case held my attention for a long while. The lighting on the carved slab was beautiful."
+   ],
+   "c03": [
+    "Several labels were too small to read. The cafe queue took most of our hour.",
+    "Looking back, though, that coloured the day less than I expected. The lighting on the carved slab was beautiful. My children loved handling the replica pots."
+   ],
+   "c04": [
+    "Several labels were too small to read. The cafe queue took most of our hour.",
+    "One more thing, which matters more to me. The audio guide stopped working twice. Several labels were too small to read."
+   ],
+   "c05": [
+    "My children loved handling the replica pots. Staff explained the loom weights very clearly.",
+    "Looking back, though, that coloured the day less than I expected. The lift was out of order and nobody told us. The audio guide stopped working twice."
+   ],
+   "c06": [
+    "My children loved handling the replica pots. The lighting on the carved slab was beautiful.",
+    "Looking back, though, that coloured the day less than I expected. The lift was out of order and nobody told us. The cafe queue took most of our hour."
+   ]
+  },
+  "id": 18,
+  "kind": "unreadable",
+  "limit": null,
+  "place": "a geology gallery"
+ },
+ {
+  "bad": "c05",
+  "docs": {
+   "c01": [
+    "The cafe queue took most of our hour. The audio guide stopped working twice.",
+    "Looking back, though, that coloured the day less than I expected. The cafe queue took most of our hour. The audio guide stopped working twice."
+   ],
+   "c02": [
+    "Staff explained the loom weights very clearly. My children loved handling the replica pots.",
+    "Looking back, though, that coloured the day less than I expected. Staff explained the loom weights very clearly. The lighting on the carved slab was beautiful."
+   ],
+   "c03": [
+    "Staff explained the loom weights very clearly. The bone flute case held my attention for a long while.",
+    "Looking back, though, that coloured the day less than I expected. The lighting on the carved slab was beautiful. The bone flute case held my attention for a long while."
+   ],
+   "c04": [
+    "The cafe queue took most of our hour. Several labels were too small to read.",
+    "That said, my view changed by the end. The audio guide stopped working twice. The cafe queue took most of our hour."
+   ],
+   "c05": [
+    "The lift was out of order and nobody told us. Several labels were too small to read.",
+    "I should add what happened afterwards. The cafe queue took most of our hour. The lift was out of order and nobody told us."
+   ],
+   "c06": [
+    "The lighting on the carved slab was beautiful. Staff explained the loom weights very clearly.",
+    "Looking back, though, that coloured the day less than I expected. Several labels were too small to read. The cafe queue took most of our hour."
+   ]
+  },
+  "id": 19,
+  "kind": "missing",
+  "limit": null,
+  "place": "a harbour museum"
+ },
+ {
+  "bad": "c02",
+  "docs": {
+   "c01": [
+    "Staff explained the loom weights very clearly. The bone flute case held my attention for a long while.",
+    "That said, my view changed by the end. The lift was out of order and nobody told us. The cafe queue took most of our hour."
+   ],
+   "c02": [
+    "The bone flute case held my attention for a long while. The lighting on the carved slab was beautiful.",
+    "Looking back, though, that coloured the day less than I expected. My children loved handling the replica pots. The bone flute case held my attention for a long while."
+   ],
+   "c03": [
+    "The lift was out of order and nobody told us. Several labels were too small to read.",
+    "One more thing, which matters more to me. Staff explained the loom weights very clearly. The lighting on the carved slab was beautiful."
+   ],
+   "c04": [
+    "The cafe queue took most of our hour. The lift was out of order and nobody told us.",
+    "One more thing, which matters more to me. The cafe queue took most of our hour. The audio guide stopped working twice."
+   ],
+   "c05": [
+    "The lighting on the carved slab was beautiful. The bone flute case held my attention for a long while.",
+    "That said, my view changed by the end. The bone flute case held my attention for a long while. The lighting on the carved slab was beautiful."
+   ],
+   "c06": [
+    "The audio guide stopped working twice. Several labels were too small to read.",
+    "One more thing, which matters more to me. The lighting on the carved slab was beautiful. The bone flute case held my attention for a long while."
+   ]
+  },
+  "id": 20,
+  "kind": "limit",
+  "limit": 18,
+  "place": "a geology gallery"
+ },
+ {
+  "bad": "c05",
+  "docs": {
+   "c01": [
+    "My children loved handling the replica pots. Staff explained the loom weights very clearly.",
+    "Looking back, though, that coloured the day less than I expected. Several labels were too small to read. The lift was out of order and nobody told us."
+   ],
+   "c02": [
+    "The cafe queue took most of our hour. Several labels were too small to read.",
+    "That said, my view changed by the end. Staff explained the loom weights very clearly. My children loved handling the replica pots."
+   ],
+   "c03": [
+    "Several labels were too small to read. The audio guide stopped working twice.",
+    "Looking back, though, that coloured the day less than I expected. My children loved handling the replica pots. The bone flute case held my attention for a long while."
+   ],
+   "c04": [
+    "The bone flute case held my attention for a long while. The lighting on the carved slab was beautiful.",
+    "Looking back, though, that coloured the day less than I expected. The audio guide stopped working twice. Several labels were too small to read."
+   ],
+   "c05": [
+    "The lighting on the carved slab was beautiful. My children loved handling the replica pots.",
+    "Looking back, though, that coloured the day less than I expected. The bone flute case held my attention for a long while. My children loved handling the replica pots."
+   ],
+   "c06": [
+    "Several labels were too small to read. The lift was out of order and nobody told us.",
+    "Looking back, though, that coloured the day less than I expected. Several labels were too small to read. The cafe queue took most of our hour."
+   ]
+  },
+  "id": 21,
+  "kind": "unreadable",
+  "limit": null,
+  "place": "a harbour museum"
+ },
+ {
+  "bad": "c04",
+  "docs": {
+   "c01": [
+    "Staff explained the loom weights very clearly. The lighting on the carved slab was beautiful.",
+    "I should add what happened afterwards. The lift was out of order and nobody told us. The cafe queue took most of our hour."
+   ],
+   "c02": [
+    "Staff explained the loom weights very clearly. The bone flute case held my attention for a long while.",
+    "I should add what happened afterwards. Staff explained the loom weights very clearly. My children loved handling the replica pots."
+   ],
+   "c03": [
+    "The audio guide stopped working twice. The cafe queue took most of our hour.",
+    "Looking back, though, that coloured the day less than I expected. The bone flute case held my attention for a long while. The lighting on the carved slab was beautiful."
+   ],
+   "c04": [
+    "The cafe queue took most of our hour. The lift was out of order and nobody told us.",
+    "That said, my view changed by the end. The lift was out of order and nobody told us. The cafe queue took most of our hour."
+   ],
+   "c05": [
+    "My children loved handling the replica pots. The bone flute case held my attention for a long while.",
+    "Looking back, though, that coloured the day less than I expected. The lift was out of order and nobody told us. Several labels were too small to read."
+   ],
+   "c06": [
+    "The bone flute case held my attention for a long while. My children loved handling the replica pots.",
+    "I should add what happened afterwards. The bone flute case held my attention for a long while. Staff explained the loom weights very clearly."
+   ]
+  },
+  "id": 22,
+  "kind": "missing",
+  "limit": null,
+  "place": "a railway museum"
+ },
+ {
+  "bad": "c03",
+  "docs": {
+   "c01": [
+    "The lighting on the carved slab was beautiful. Staff explained the loom weights very clearly.",
+    "That said, my view changed by the end. The bone flute case held my attention for a long while. Staff explained the loom weights very clearly."
+   ],
+   "c02": [
+    "Several labels were too small to read. The lift was out of order and nobody told us.",
+    "One more thing, which matters more to me. The bone flute case held my attention for a long while. Staff explained the loom weights very clearly."
+   ],
+   "c03": [
+    "The bone flute case held my attention for a long while. My children loved handling the replica pots.",
+    "Looking back, though, that coloured the day less than I expected. Staff explained the loom weights very clearly. The bone flute case held my attention for a long while."
+   ],
+   "c04": [
+    "My children loved handling the replica pots. The bone flute case held my attention for a long while.",
+    "One more thing, which matters more to me. Several labels were too small to read. The cafe queue took most of our hour."
+   ],
+   "c05": [
+    "The bone flute case held my attention for a long while. Staff explained the loom weights very clearly.",
+    "Looking back, though, that coloured the day less than I expected. The cafe queue took most of our hour. The audio guide stopped working twice."
+   ],
+   "c06": [
+    "Staff explained the loom weights very clearly. The lighting on the carved slab was beautiful.",
+    "I should add what happened afterwards. Several labels were too small to read. The audio guide stopped working twice."
+   ]
+  },
+  "id": 23,
+  "kind": "limit",
+  "limit": 18,
+  "place": "a harbour museum"
+ },
+ {
+  "bad": "c05",
+  "docs": {
+   "c01": [
+    "The audio guide stopped working twice. The cafe queue took most of our hour.",
+    "That said, my view changed by the end. The lift was out of order and nobody told us. The cafe queue took most of our hour."
+   ],
+   "c02": [
+    "The cafe queue took most of our hour. The lift was out of order and nobody told us.",
+    "That said, my view changed by the end. The audio guide stopped working twice. The cafe queue took most of our hour."
+   ],
+   "c03": [
+    "The lighting on the carved slab was beautiful. Staff explained the loom weights very clearly.",
+    "One more thing, which matters more to me. Several labels were too small to read. The cafe queue took most of our hour."
+   ],
+   "c04": [
+    "The lighting on the carved slab was beautiful. My children loved handling the replica pots.",
+    "Looking back, though, that coloured the day less than I expected. My children loved handling the replica pots. The bone flute case held my attention for a long while."
+   ],
+   "c05": [
+    "My children loved handling the replica pots. The lighting on the carved slab was beautiful.",
+    "I should add what happened afterwards. The audio guide stopped working twice. The lift was out of order and nobody told us."
+   ],
+   "c06": [
+    "The bone flute case held my attention for a long while. Staff explained the loom weights very clearly.",
+    "One more thing, which matters more to me. My children loved handling the replica pots. The lighting on the carved slab was beautiful."
+   ]
+  },
+  "id": 24,
+  "kind": "unreadable",
+  "limit": null,
+  "place": "a harbour museum"
+ },
+ {
+  "bad": "c04",
+  "docs": {
+   "c01": [
+    "Staff explained the loom weights very clearly. The bone flute case held my attention for a long while.",
+    "I should add what happened afterwards. Several labels were too small to read. The audio guide stopped working twice."
+   ],
+   "c02": [
+    "My children loved handling the replica pots. The lighting on the carved slab was beautiful.",
+    "I should add what happened afterwards. Several labels were too small to read. The lift was out of order and nobody told us."
+   ],
+   "c03": [
+    "The lift was out of order and nobody told us. The audio guide stopped working twice.",
+    "Looking back, though, that coloured the day less than I expected. The lift was out of order and nobody told us. The cafe queue took most of our hour."
+   ],
+   "c04": [
+    "The lighting on the carved slab was beautiful. My children loved handling the replica pots.",
+    "That said, my view changed by the end. The cafe queue took most of our hour. The audio guide stopped working twice."
+   ],
+   "c05": [
+    "Staff explained the loom weights very clearly. My children loved handling the replica pots.",
+    "One more thing, which matters more to me. The audio guide stopped working twice. The lift was out of order and nobody told us."
+   ],
+   "c06": [
+    "The lift was out of order and nobody told us. The audio guide stopped working twice.",
+    "One more thing, which matters more to me. The lighting on the carved slab was beautiful. The bone flute case held my attention for a long while."
+   ]
+  },
+  "id": 25,
+  "kind": "missing",
+  "limit": null,
+  "place": "a harbour museum"
+ },
+ {
+  "bad": "c01",
+  "docs": {
+   "c01": [
+    "Several labels were too small to read. The lift was out of order and nobody told us.",
+    "One more thing, which matters more to me. The cafe queue took most of our hour. The audio guide stopped working twice."
+   ],
+   "c02": [
+    "The lighting on the carved slab was beautiful. Staff explained the loom weights very clearly.",
+    "Looking back, though, that coloured the day less than I expected. The cafe queue took most of our hour. The lift was out of order and nobody told us."
+   ],
+   "c03": [
+    "The audio guide stopped working twice. The cafe queue took most of our hour.",
+    "I should add what happened afterwards. The lighting on the carved slab was beautiful. Staff explained the loom weights very clearly."
+   ],
+   "c04": [
+    "The lighting on the carved slab was beautiful. The bone flute case held my attention for a long while.",
+    "One more thing, which matters more to me. Staff explained the loom weights very clearly. My children loved handling the replica pots."
+   ],
+   "c05": [
+    "The bone flute case held my attention for a long while. Staff explained the loom weights very clearly.",
+    "I should add what happened afterwards. The audio guide stopped working twice. The lift was out of order and nobody told us."
+   ],
+   "c06": [
+    "My children loved handling the replica pots. The bone flute case held my attention for a long while.",
+    "One more thing, which matters more to me. The lift was out of order and nobody told us. The cafe queue took most of our hour."
+   ]
+  },
+  "id": 26,
+  "kind": "limit",
+  "limit": 18,
+  "place": "a harbour museum"
+ },
+ {
+  "bad": "c01",
+  "docs": {
+   "c01": [
+    "My children loved handling the replica pots. Staff explained the loom weights very clearly.",
+    "That said, my view changed by the end. The audio guide stopped working twice. The cafe queue took most of our hour."
+   ],
+   "c02": [
+    "The lighting on the carved slab was beautiful. My children loved handling the replica pots.",
+    "I should add what happened afterwards. Several labels were too small to read. The audio guide stopped working twice."
+   ],
+   "c03": [
+    "My children loved handling the replica pots. Staff explained the loom weights very clearly.",
+    "That said, my view changed by the end. The audio guide stopped working twice. Several labels were too small to read."
+   ],
+   "c04": [
+    "The cafe queue took most of our hour. The lift was out of order and nobody told us.",
+    "That said, my view changed by the end. The cafe queue took most of our hour. The audio guide stopped working twice."
+   ],
+   "c05": [
+    "Several labels were too small to read. The lift was out of order and nobody told us.",
+    "That said, my view changed by the end. My children loved handling the replica pots. Staff explained the loom weights very clearly."
+   ],
+   "c06": [
+    "The cafe queue took most of our hour. The lift was out of order and nobody told us.",
+    "That said, my view changed by the end. My children loved handling the replica pots. Staff explained the loom weights very clearly."
+   ]
+  },
+  "id": 27,
+  "kind": "unreadable",
+  "limit": null,
+  "place": "a geology gallery"
+ },
+ {
+  "bad": "c03",
+  "docs": {
+   "c01": [
+    "The lighting on the carved slab was beautiful. Staff explained the loom weights very clearly.",
+    "Looking back, though, that coloured the day less than I expected. The cafe queue took most of our hour. The lift was out of order and nobody told us."
+   ],
+   "c02": [
+    "The audio guide stopped working twice. The cafe queue took most of our hour.",
+    "One more thing, which matters more to me. Several labels were too small to read. The lift was out of order and nobody told us."
+   ],
+   "c03": [
+    "The audio guide stopped working twice. The cafe queue took most of our hour.",
+    "I should add what happened afterwards. The lift was out of order and nobody told us. Several labels were too small to read."
+   ],
+   "c04": [
+    "The bone flute case held my attention for a long while. Staff explained the loom weights very clearly.",
+    "That said, my view changed by the end. The bone flute case held my attention for a long while. My children loved handling the replica pots."
+   ],
+   "c05": [
+    "The cafe queue took most of our hour. The audio guide stopped working twice.",
+    "I should add what happened afterwards. The bone flute case held my attention for a long while. Staff explained the loom weights very clearly."
+   ],
+   "c06": [
+    "Several labels were too small to read. The cafe queue took most of our hour.",
+    "That said, my view changed by the end. My children loved handling the replica pots. The bone flute case held my attention for a long while."
+   ]
+  },
+  "id": 28,
+  "kind": "missing",
+  "limit": null,
+  "place": "a castle"
+ },
+ {
+  "bad": "c05",
+  "docs": {
+   "c01": [
+    "The lighting on the carved slab was beautiful. The bone flute case held my attention for a long while.",
+    "I should add what happened afterwards. The audio guide stopped working twice. The cafe queue took most of our hour."
+   ],
+   "c02": [
+    "Staff explained the loom weights very clearly. The bone flute case held my attention for a long while.",
+    "That said, my view changed by the end. The bone flute case held my attention for a long while. The lighting on the carved slab was beautiful."
+   ],
+   "c03": [
+    "The bone flute case held my attention for a long while. Staff explained the loom weights very clearly.",
+    "Looking back, though, that coloured the day less than I expected. My children loved handling the replica pots. The bone flute case held my attention for a long while."
+   ],
+   "c04": [
+    "The audio guide stopped working twice. Several labels were too small to read.",
+    "I should add what happened afterwards. The bone flute case held my attention for a long while. My children loved handling the replica pots."
+   ],
+   "c05": [
+    "The audio guide stopped working twice. Several labels were too small to read.",
+    "Looking back, though, that coloured the day less than I expected. The cafe queue took most of our hour. The lift was out of order and nobody told us."
+   ],
+   "c06": [
+    "The lighting on the carved slab was beautiful. Staff explained the loom weights very clearly.",
+    "Looking back, though, that coloured the day less than I expected. The audio guide stopped working twice. Several labels were too small to read."
+   ]
+  },
+  "id": 29,
+  "kind": "limit",
+  "limit": 18,
+  "place": "a railway museum"
+ },
+ {
+  "bad": "c03",
+  "docs": {
+   "c01": [
+    "Several labels were too small to read. The audio guide stopped working twice.",
+    "I should add what happened afterwards. The lighting on the carved slab was beautiful. My children loved handling the replica pots."
+   ],
+   "c02": [
+    "Staff explained the loom weights very clearly. The bone flute case held my attention for a long while.",
+    "I should add what happened afterwards. The lighting on the carved slab was beautiful. The bone flute case held my attention for a long while."
+   ],
+   "c03": [
+    "The lift was out of order and nobody told us. The cafe queue took most of our hour.",
+    "I should add what happened afterwards. The bone flute case held my attention for a long while. The lighting on the carved slab was beautiful."
+   ],
+   "c04": [
+    "My children loved handling the replica pots. The lighting on the carved slab was beautiful.",
+    "That said, my view changed by the end. The cafe queue took most of our hour. The audio guide stopped working twice."
+   ],
+   "c05": [
+    "The audio guide stopped working twice. The cafe queue took most of our hour.",
+    "One more thing, which matters more to me. Staff explained the loom weights very clearly. The lighting on the carved slab was beautiful."
+   ],
+   "c06": [
+    "The lighting on the carved slab was beautiful. My children loved handling the replica pots.",
+    "That said, my view changed by the end. The cafe queue took most of our hour. The audio guide stopped working twice."
+   ]
+  },
+  "id": 30,
+  "kind": "unreadable",
+  "limit": null,
+  "place": "a harbour museum"
+ },
+ {
+  "bad": "c05",
+  "docs": {
+   "c01": [
+    "The lighting on the carved slab was beautiful. The bone flute case held my attention for a long while.",
+    "That said, my view changed by the end. Several labels were too small to read. The lift was out of order and nobody told us."
+   ],
+   "c02": [
+    "Staff explained the loom weights very clearly. My children loved handling the replica pots.",
+    "I should add what happened afterwards. The lift was out of order and nobody told us. Several labels were too small to read."
+   ],
+   "c03": [
+    "Staff explained the loom weights very clearly. My children loved handling the replica pots.",
+    "That said, my view changed by the end. The bone flute case held my attention for a long while. The lighting on the carved slab was beautiful."
+   ],
+   "c04": [
+    "The audio guide stopped working twice. The cafe queue took most of our hour.",
+    "I should add what happened afterwards. The bone flute case held my attention for a long while. My children loved handling the replica pots."
+   ],
+   "c05": [
+    "My children loved handling the replica pots. Staff explained the loom weights very clearly.",
+    "Looking back, though, that coloured the day less than I expected. Several labels were too small to read. The cafe queue took most of our hour."
+   ],
+   "c06": [
+    "Staff explained the loom weights very clearly. The lighting on the carved slab was beautiful.",
+    "I should add what happened afterwards. The audio guide stopped working twice. Several labels were too small to read."
+   ]
+  },
+  "id": 31,
+  "kind": "missing",
+  "limit": null,
+  "place": "a geology gallery"
+ },
+ {
+  "bad": "c04",
+  "docs": {
+   "c01": [
+    "The lift was out of order and nobody told us. Several labels were too small to read.",
+    "One more thing, which matters more to me. The lighting on the carved slab was beautiful. The bone flute case held my attention for a long while."
+   ],
+   "c02": [
+    "My children loved handling the replica pots. The bone flute case held my attention for a long while.",
+    "That said, my view changed by the end. The lift was out of order and nobody told us. The cafe queue took most of our hour."
+   ],
+   "c03": [
+    "The lift was out of order and nobody told us. The cafe queue took most of our hour.",
+    "One more thing, which matters more to me. Staff explained the loom weights very clearly. The lighting on the carved slab was beautiful."
+   ],
+   "c04": [
+    "The audio guide stopped working twice. The lift was out of order and nobody told us.",
+    "That said, my view changed by the end. The lighting on the carved slab was beautiful. Staff explained the loom weights very clearly."
+   ],
+   "c05": [
+    "The lift was out of order and nobody told us. The cafe queue took most of our hour.",
+    "One more thing, which matters more to me. The bone flute case held my attention for a long while. Staff explained the loom weights very clearly."
+   ],
+   "c06": [
+    "My children loved handling the replica pots. Staff explained the loom weights very clearly.",
+    "One more thing, which matters more to me. The lighting on the carved slab was beautiful. My children loved handling the replica pots."
+   ]
+  },
+  "id": 32,
+  "kind": "limit",
+  "limit": 18,
+  "place": "a castle"
+ },
+ {
+  "bad": "c03",
+  "docs": {
+   "c01": [
+    "The audio guide stopped working twice. The cafe queue took most of our hour.",
+    "That said, my view changed by the end. Staff explained the loom weights very clearly. The lighting on the carved slab was beautiful."
+   ],
+   "c02": [
+    "My children loved handling the replica pots. The lighting on the carved slab was beautiful.",
+    "That said, my view changed by the end. The lighting on the carved slab was beautiful. My children loved handling the replica pots."
+   ],
+   "c03": [
+    "Staff explained the loom weights very clearly. The lighting on the carved slab was beautiful.",
+    "That said, my view changed by the end. Several labels were too small to read. The cafe queue took most of our hour."
+   ],
+   "c04": [
+    "The bone flute case held my attention for a long while. My children loved handling the replica pots.",
+    "That said, my view changed by the end. The audio guide stopped working twice. The cafe queue took most of our hour."
+   ],
+   "c05": [
+    "The lighting on the carved slab was beautiful. The bone flute case held my attention for a long while.",
+    "Looking back, though, that coloured the day less than I expected. The lift was out of order and nobody told us. The audio guide stopped working twice."
+   ],
+   "c06": [
+    "The bone flute case held my attention for a long while. Staff explained the loom weights very clearly.",
+    "I should add what happened afterwards. My children loved handling the replica pots. The bone flute case held my attention for a long while."
+   ]
+  },
+  "id": 33,
+  "kind": "unreadable",
+  "limit": null,
+  "place": "a harbour museum"
+ },
+ {
+  "bad": "c03",
+  "docs": {
+   "c01": [
+    "The audio guide stopped working twice. The lift was out of order and nobody told us.",
+    "I should add what happened afterwards. The lift was out of order and nobody told us. Several labels were too small to read."
+   ],
+   "c02": [
+    "The audio guide stopped working twice. The cafe queue took most of our hour.",
+    "I should add what happened afterwards. Staff explained the loom weights very clearly. My children loved handling the replica pots."
+   ],
+   "c03": [
+    "Several labels were too small to read. The lift was out of order and nobody told us.",
+    "One more thing, which matters more to me. The lighting on the carved slab was beautiful. The bone flute case held my attention for a long while."
+   ],
+   "c04": [
+    "Staff explained the loom weights very clearly. The lighting on the carved slab was beautiful.",
+    "Looking back, though, that coloured the day less than I expected. Several labels were too small to read. The cafe queue took most of our hour."
+   ],
+   "c05": [
+    "The lighting on the carved slab was beautiful. Staff explained the loom weights very clearly.",
+    "I should add what happened afterwards. The lighting on the carved slab was beautiful. The bone flute case held my attention for a long while."
+   ],
+   "c06": [
+    "The bone flute case held my attention for a long while. Staff explained the loom weights very clearly.",
+    "Looking back, though, that coloured the day less than I expected. Several labels were too small to read. The lift was out of order and nobody told us."
+   ]
+  },
+  "id": 34,
+  "kind": "missing",
+  "limit": null,
+  "place": "a geology gallery"
+ },
+ {
+  "bad": "c06",
+  "docs": {
+   "c01": [
+    "The lighting on the carved slab was beautiful. My children loved handling the replica pots.",
+    "That said, my view changed by the end. The lighting on the carved slab was beautiful. The bone flute case held my attention for a long while."
+   ],
+   "c02": [
+    "The lift was out of order and nobody told us. The audio guide stopped working twice.",
+    "That said, my view changed by the end. The lighting on the carved slab was beautiful. The bone flute case held my attention for a long while."
+   ],
+   "c03": [
+    "Several labels were too small to read. The cafe queue took most of our hour.",
+    "Looking back, though, that coloured the day less than I expected. Staff explained the loom weights very clearly. The bone flute case held my attention for a long while."
+   ],
+   "c04": [
+    "The lift was out of order and nobody told us. The audio guide stopped working twice.",
+    "That said, my view changed by the end. Staff explained the loom weights very clearly. The bone flute case held my attention for a long while."
+   ],
+   "c05": [
+    "Several labels were too small to read. The cafe queue took most of our hour.",
+    "One more thing, which matters more to me. Staff explained the loom weights very clearly. The bone flute case held my attention for a long while."
+   ],
+   "c06": [
+    "The lift was out of order and nobody told us. The audio guide stopped working twice.",
+    "One more thing, which matters more to me. My children loved handling the replica pots. The lighting on the carved slab was beautiful."
+   ]
+  },
+  "id": 35,
+  "kind": "limit",
+  "limit": 18,
+  "place": "a textile museum"
+ },
+ {
+  "bad": "c01",
+  "docs": {
+   "c01": [
+    "The cafe queue took most of our hour. The lift was out of order and nobody told us.",
+    "That said, my view changed by the end. My children loved handling the replica pots. The bone flute case held my attention for a long while."
+   ],
+   "c02": [
+    "The lighting on the carved slab was beautiful. My children loved handling the replica pots.",
+    "That said, my view changed by the end. The cafe queue took most of our hour. The lift was out of order and nobody told us."
+   ],
+   "c03": [
+    "The lift was out of order and nobody told us. Several labels were too small to read.",
+    "That said, my view changed by the end. Several labels were too small to read. The cafe queue took most of our hour."
+   ],
+   "c04": [
+    "Staff explained the loom weights very clearly. The lighting on the carved slab was beautiful.",
+    "I should add what happened afterwards. The cafe queue took most of our hour. The audio guide stopped working twice."
+   ],
+   "c05": [
+    "The lighting on the carved slab was beautiful. My children loved handling the replica pots.",
+    "One more thing, which matters more to me. Staff explained the loom weights very clearly. My children loved handling the replica pots."
+   ],
+   "c06": [
+    "The cafe queue took most of our hour. The audio guide stopped working twice.",
+    "One more thing, which matters more to me. Staff explained the loom weights very clearly. My children loved handling the replica pots."
+   ]
+  },
+  "id": 36,
+  "kind": "unreadable",
+  "limit": null,
+  "place": "a textile museum"
+ },
+ {
+  "bad": "c05",
+  "docs": {
+   "c01": [
+    "Staff explained the loom weights very clearly. The lighting on the carved slab was beautiful.",
+    "Looking back, though, that coloured the day less than I expected. The lift was out of order and nobody told us. The cafe queue took most of our hour."
+   ],
+   "c02": [
+    "The audio guide stopped working twice. The lift was out of order and nobody told us.",
+    "That said, my view changed by the end. The bone flute case held my attention for a long while. Staff explained the loom weights very clearly."
+   ],
+   "c03": [
+    "Several labels were too small to read. The cafe queue took most of our hour.",
+    "I should add what happened afterwards. Staff explained the loom weights very clearly. The bone flute case held my attention for a long while."
+   ],
+   "c04": [
+    "The bone flute case held my attention for a long while. My children loved handling the replica pots.",
+    "One more thing, which matters more to me. Several labels were too small to read. The audio guide stopped working twice."
+   ],
+   "c05": [
+    "The cafe queue took most of our hour. The audio guide stopped working twice.",
+    "One more thing, which matters more to me. The cafe queue took most of our hour. Several labels were too small to read."
+   ],
+   "c06": [
+    "The audio guide stopped working twice. Several labels were too small to read.",
+    "One more thing, which matters more to me. My children loved handling the replica pots. The lighting on the carved slab was beautiful."
+   ]
+  },
+  "id": 37,
+  "kind": "missing",
+  "limit": null,
+  "place": "a harbour museum"
+ },
+ {
+  "bad": "c01",
+  "docs": {
+   "c01": [
+    "My children loved handling the replica pots. The lighting on the carved slab was beautiful.",
+    "That said, my view changed by the end. The audio guide stopped working twice. The cafe queue took most of our hour."
+   ],
+   "c02": [
+    "The bone flute case held my attention for a long while. The lighting on the carved slab was beautiful.",
+    "I should add what happened afterwards. The bone flute case held my attention for a long while. My children loved handling the replica pots."
+   ],
+   "c03": [
+    "The lighting on the carved slab was beautiful. The bone flute case held my attention for a long while.",
+    "Looking back, though, that coloured the day less than I expected. Several labels were too small to read. The lift was out of order and nobody told us."
+   ],
+   "c04": [
+    "The lighting on the carved slab was beautiful. My children loved handling the replica pots.",
+    "I should add what happened afterwards. The bone flute case held my attention for a long while. My children loved handling the replica pots."
+   ],
+   "c05": [
+    "My children loved handling the replica pots. Staff explained the loom weights very clearly.",
+    "One more thing, which matters more to me. The lighting on the carved slab was beautiful. My children loved handling the replica pots."
+   ],
+   "c06": [
+    "The bone flute case held my attention for a long while. The lighting on the carved slab was beautiful.",
+    "Looking back, though, that coloured the day less than I expected. Staff explained the loom weights very clearly. The lighting on the carved slab was beautiful."
+   ]
+  },
+  "id": 38,
+  "kind": "limit",
+  "limit": 18,
+  "place": "a textile museum"
+ },
+ {
+  "bad": "c05",
+  "docs": {
+   "c01": [
+    "The lighting on the carved slab was beautiful. The bone flute case held my attention for a long while.",
+    "That said, my view changed by the end. The bone flute case held my attention for a long while. The lighting on the carved slab was beautiful."
+   ],
+   "c02": [
+    "Staff explained the loom weights very clearly. My children loved handling the replica pots.",
+    "That said, my view changed by the end. Several labels were too small to read. The audio guide stopped working twice."
+   ],
+   "c03": [
+    "Several labels were too small to read. The lift was out of order and nobody told us.",
+    "One more thing, which matters more to me. My children loved handling the replica pots. The bone flute case held my attention for a long while."
+   ],
+   "c04": [
+    "The lift was out of order and nobody told us. Several labels were too small to read.",
+    "Looking back, though, that coloured the day less than I expected. The lift was out of order and nobody told us. The audio guide stopped working twice."
+   ],
+   "c05": [
+    "The lift was out of order and nobody told us. Several labels were too small to read.",
+    "Looking back, though, that coloured the day less than I expected. Staff explained the loom weights very clearly. The bone flute case held my attention for a long while."
+   ],
+   "c06": [
+    "The cafe queue took most of our hour. The lift was out of order and nobody told us.",
+    "That said, my view changed by the end. My children loved handling the replica pots. Staff explained the loom weights very clearly."
+   ]
+  },
+  "id": 39,
+  "kind": "unreadable",
+  "limit": null,
+  "place": "a geology gallery"
+ },
+ {
+  "bad": "c05",
+  "docs": {
+   "c01": [
+    "The audio guide stopped working twice. Several labels were too small to read.",
+    "I should add what happened afterwards. The bone flute case held my attention for a long while. Staff explained the loom weights very clearly."
+   ],
+   "c02": [
+    "My children loved handling the replica pots. The lighting on the carved slab was beautiful.",
+    "One more thing, which matters more to me. The lift was out of order and nobody told us. The cafe queue took most of our hour."
+   ],
+   "c03": [
+    "The cafe queue took most of our hour. The lift was out of order and nobody told us.",
+    "That said, my view changed by the end. The cafe queue took most of our hour. The audio guide stopped working twice."
+   ],
+   "c04": [
+    "Several labels were too small to read. The cafe queue took most of our hour.",
+    "One more thing, which matters more to me. The lighting on the carved slab was beautiful. The bone flute case held my attention for a long while."
+   ],
+   "c05": [
+    "Several labels were too small to read. The lift was out of order and nobody told us.",
+    "Looking back, though, that coloured the day less than I expected. Staff explained the loom weights very clearly. My children loved handling the replica pots."
+   ],
+   "c06": [
+    "Several labels were too small to read. The lift was out of order and nobody told us.",
+    "One more thing, which matters more to me. The lighting on the carved slab was beautiful. My children loved handling the replica pots."
+   ]
+  },
+  "id": 1000,
+  "kind": "missing",
+  "limit": null,
+  "place": "a castle"
+ },
+ {
+  "bad": "c05",
+  "docs": {
+   "c01": [
+    "The cafe queue took most of our hour. The lift was out of order and nobody told us.",
+    "One more thing, which matters more to me. The audio guide stopped working twice. The cafe queue took most of our hour."
+   ],
+   "c02": [
+    "Several labels were too small to read. The lift was out of order and nobody told us.",
+    "Looking back, though, that coloured the day less than I expected. The cafe queue took most of our hour. The audio guide stopped working twice."
+   ],
+   "c03": [
+    "The audio guide stopped working twice. The cafe queue took most of our hour.",
+    "Looking back, though, that coloured the day less than I expected. The audio guide stopped working twice. Several labels were too small to read."
+   ],
+   "c04": [
+    "The lift was out of order and nobody told us. The cafe queue took most of our hour.",
+    "I should add what happened afterwards. Staff explained the loom weights very clearly. The lighting on the carved slab was beautiful."
+   ],
+   "c05": [
+    "The lighting on the carved slab was beautiful. The bone flute case held my attention for a long while.",
+    "One more thing, which matters more to me. The audio guide stopped working twice. The lift was out of order and nobody told us."
+   ],
+   "c06": [
+    "The bone flute case held my attention for a long while. The lighting on the carved slab was beautiful.",
+    "I should add what happened afterwards. The lift was out of order and nobody told us. The cafe queue took most of our hour."
+   ]
+  },
+  "id": 1001,
+  "kind": "limit",
+  "limit": 18,
+  "place": "a railway museum"
+ },
+ {
+  "bad": "c04",
+  "docs": {
+   "c01": [
+    "The lighting on the carved slab was beautiful. Staff explained the loom weights very clearly.",
+    "I should add what happened afterwards. Staff explained the loom weights very clearly. The bone flute case held my attention for a long while."
+   ],
+   "c02": [
+    "Staff explained the loom weights very clearly. The lighting on the carved slab was beautiful.",
+    "I should add what happened afterwards. Several labels were too small to read. The cafe queue took most of our hour."
+   ],
+   "c03": [
+    "My children loved handling the replica pots. The lighting on the carved slab was beautiful.",
+    "That said, my view changed by the end. The cafe queue took most of our hour. The audio guide stopped working twice."
+   ],
+   "c04": [
+    "Staff explained the loom weights very clearly. The bone flute case held my attention for a long while.",
+    "That said, my view changed by the end. My children loved handling the replica pots. Staff explained the loom weights very clearly."
+   ],
+   "c05": [
+    "The lighting on the carved slab was beautiful. My children loved handling the replica pots.",
+    "I should add what happened afterwards. The lighting on the carved slab was beautiful. My children loved handling the replica pots."
+   ],
+   "c06": [
+    "Several labels were too small to read. The cafe queue took most of our hour.",
+    "One more thing, which matters more to me. The lift was out of order and nobody told us. Several labels were too small to read."
+   ]
+  },
+  "id": 1002,
+  "kind": "unreadable",
+  "limit": null,
+  "place": "a geology gallery"
+ },
+ {
+  "bad": "c01",
+  "docs": {
+   "c01": [
+    "The lift was out of order and nobody told us. Several labels were too small to read.",
+    "Looking back, though, that coloured the day less than I expected. My children loved handling the replica pots. The lighting on the carved slab was beautiful."
+   ],
+   "c02": [
+    "The cafe queue took most of our hour. The lift was out of order and nobody told us.",
+    "I should add what happened afterwards. My children loved handling the replica pots. Staff explained the loom weights very clearly."
+   ],
+   "c03": [
+    "The audio guide stopped working twice. Several labels were too small to read.",
+    "Looking back, though, that coloured the day less than I expected. The audio guide stopped working twice. The cafe queue took most of our hour."
+   ],
+   "c04": [
+    "Staff explained the loom weights very clearly. The lighting on the carved slab was beautiful.",
+    "Looking back, though, that coloured the day less than I expected. Several labels were too small to read. The cafe queue took most of our hour."
+   ],
+   "c05": [
+    "The lift was out of order and nobody told us. The cafe queue took most of our hour.",
+    "That said, my view changed by the end. My children loved handling the replica pots. The lighting on the carved slab was beautiful."
+   ],
+   "c06": [
+    "The audio guide stopped working twice. Several labels were too small to read.",
+    "That said, my view changed by the end. My children loved handling the replica pots. The bone flute case held my attention for a long while."
+   ]
+  },
+  "id": 1003,
+  "kind": "missing",
+  "limit": null,
+  "place": "a railway museum"
+ },
+ {
+  "bad": "c01",
+  "docs": {
+   "c01": [
+    "The lighting on the carved slab was beautiful. Staff explained the loom weights very clearly.",
+    "That said, my view changed by the end. The cafe queue took most of our hour. The audio guide stopped working twice."
+   ],
+   "c02": [
+    "The lift was out of order and nobody told us. Several labels were too small to read.",
+    "One more thing, which matters more to me. Staff explained the loom weights very clearly. The lighting on the carved slab was beautiful."
+   ],
+   "c03": [
+    "The audio guide stopped working twice. Several labels were too small to read.",
+    "One more thing, which matters more to me. The lighting on the carved slab was beautiful. My children loved handling the replica pots."
+   ],
+   "c04": [
+    "My children loved handling the replica pots. Staff explained the loom weights very clearly.",
+    "That said, my view changed by the end. The cafe queue took most of our hour. The audio guide stopped working twice."
+   ],
+   "c05": [
+    "The cafe queue took most of our hour. The audio guide stopped working twice.",
+    "That said, my view changed by the end. The lighting on the carved slab was beautiful. My children loved handling the replica pots."
+   ],
+   "c06": [
+    "My children loved handling the replica pots. Staff explained the loom weights very clearly.",
+    "That said, my view changed by the end. The cafe queue took most of our hour. The lift was out of order and nobody told us."
+   ]
+  },
+  "id": 1004,
+  "kind": "limit",
+  "limit": 18,
+  "place": "a railway museum"
+ },
+ {
+  "bad": "c05",
+  "docs": {
+   "c01": [
+    "The cafe queue took most of our hour. Several labels were too small to read.",
+    "One more thing, which matters more to me. The bone flute case held my attention for a long while. My children loved handling the replica pots."
+   ],
+   "c02": [
+    "The audio guide stopped working twice. The cafe queue took most of our hour.",
+    "Looking back, though, that coloured the day less than I expected. The cafe queue took most of our hour. The lift was out of order and nobody told us."
+   ],
+   "c03": [
+    "The bone flute case held my attention for a long while. My children loved handling the replica pots.",
+    "Looking back, though, that coloured the day less than I expected. The cafe queue took most of our hour. Several labels were too small to read."
+   ],
+   "c04": [
+    "The bone flute case held my attention for a long while. The lighting on the carved slab was beautiful.",
+    "That said, my view changed by the end. The audio guide stopped working twice. The cafe queue took most of our hour."
+   ],
+   "c05": [
+    "My children loved handling the replica pots. Staff explained the loom weights very clearly.",
+    "I should add what happened afterwards. The bone flute case held my attention for a long while. The lighting on the carved slab was beautiful."
+   ],
+   "c06": [
+    "The lighting on the carved slab was beautiful. My children loved handling the replica pots.",
+    "I should add what happened afterwards. The audio guide stopped working twice. The cafe queue took most of our hour."
+   ]
+  },
+  "id": 1005,
+  "kind": "unreadable",
+  "limit": null,
+  "place": "a castle"
+ },
+ {
+  "bad": "c02",
+  "docs": {
+   "c01": [
+    "Several labels were too small to read. The cafe queue took most of our hour.",
+    "One more thing, which matters more to me. The cafe queue took most of our hour. The lift was out of order and nobody told us."
+   ],
+   "c02": [
+    "The lift was out of order and nobody told us. The cafe queue took most of our hour.",
+    "I should add what happened afterwards. Staff explained the loom weights very clearly. My children loved handling the replica pots."
+   ],
+   "c03": [
+    "My children loved handling the replica pots. The lighting on the carved slab was beautiful.",
+    "I should add what happened afterwards. The bone flute case held my attention for a long while. My children loved handling the replica pots."
+   ],
+   "c04": [
+    "The lift was out of order and nobody told us. Several labels were too small to read.",
+    "One more thing, which matters more to me. The bone flute case held my attention for a long while. Staff explained the loom weights very clearly."
+   ],
+   "c05": [
+    "The lighting on the carved slab was beautiful. The bone flute case held my attention for a long while.",
+    "I should add what happened afterwards. The bone flute case held my attention for a long while. My children loved handling the replica pots."
+   ],
+   "c06": [
+    "Several labels were too small to read. The audio guide stopped working twice.",
+    "I should add what happened afterwards. The cafe queue took most of our hour. Several labels were too small to read."
+   ]
+  },
+  "id": 1006,
+  "kind": "missing",
+  "limit": null,
+  "place": "a textile museum"
+ },
+ {
+  "bad": "c04",
+  "docs": {
+   "c01": [
+    "The bone flute case held my attention for a long while. Staff explained the loom weights very clearly.",
+    "I should add what happened afterwards. The cafe queue took most of our hour. The audio guide stopped working twice."
+   ],
+   "c02": [
+    "The lighting on the carved slab was beautiful. The bone flute case held my attention for a long while.",
+    "That said, my view changed by the end. The audio guide stopped working twice. The lift was out of order and nobody told us."
+   ],
+   "c03": [
+    "The cafe queue took most of our hour. The audio guide stopped working twice.",
+    "I should add what happened afterwards. The audio guide stopped working twice. The lift was out of order and nobody told us."
+   ],
+   "c04": [
+    "The cafe queue took most of our hour. Several labels were too small to read.",
+    "That said, my view changed by the end. The bone flute case held my attention for a long while. My children loved handling the replica pots."
+   ],
+   "c05": [
+    "Several labels were too small to read. The cafe queue took most of our hour.",
+    "I should add what happened afterwards. Several labels were too small to read. The cafe queue took most of our hour."
+   ],
+   "c06": [
+    "The lift was out of order and nobody told us. Several labels were too small to read.",
+    "I should add what happened afterwards. The audio guide stopped working twice. Several labels were too small to read."
+   ]
+  },
+  "id": 1007,
+  "kind": "limit",
+  "limit": 18,
+  "place": "a railway museum"
+ },
+ {
+  "bad": "c04",
+  "docs": {
+   "c01": [
+    "The bone flute case held my attention for a long while. The lighting on the carved slab was beautiful.",
+    "Looking back, though, that coloured the day less than I expected. The audio guide stopped working twice. The lift was out of order and nobody told us."
+   ],
+   "c02": [
+    "Several labels were too small to read. The lift was out of order and nobody told us.",
+    "I should add what happened afterwards. Several labels were too small to read. The cafe queue took most of our hour."
+   ],
+   "c03": [
+    "Staff explained the loom weights very clearly. My children loved handling the replica pots.",
+    "Looking back, though, that coloured the day less than I expected. Several labels were too small to read. The audio guide stopped working twice."
+   ],
+   "c04": [
+    "The cafe queue took most of our hour. The lift was out of order and nobody told us.",
+    "That said, my view changed by the end. Several labels were too small to read. The cafe queue took most of our hour."
+   ],
+   "c05": [
+    "The bone flute case held my attention for a long while. My children loved handling the replica pots.",
+    "That said, my view changed by the end. Several labels were too small to read. The lift was out of order and nobody told us."
+   ],
+   "c06": [
+    "The lift was out of order and nobody told us. Several labels were too small to read.",
+    "One more thing, which matters more to me. The cafe queue took most of our hour. The lift was out of order and nobody told us."
+   ]
+  },
+  "id": 1008,
+  "kind": "unreadable",
+  "limit": null,
+  "place": "a castle"
+ },
+ {
+  "bad": "c04",
+  "docs": {
+   "c01": [
+    "The audio guide stopped working twice. The cafe queue took most of our hour.",
+    "One more thing, which matters more to me. Several labels were too small to read. The audio guide stopped working twice."
+   ],
+   "c02": [
+    "Several labels were too small to read. The cafe queue took most of our hour.",
+    "That said, my view changed by the end. The bone flute case held my attention for a long while. Staff explained the loom weights very clearly."
+   ],
+   "c03": [
+    "The cafe queue took most of our hour. Several labels were too small to read.",
+    "I should add what happened afterwards. Several labels were too small to read. The audio guide stopped working twice."
+   ],
+   "c04": [
+    "Staff explained the loom weights very clearly. The bone flute case held my attention for a long while.",
+    "That said, my view changed by the end. The lift was out of order and nobody told us. Several labels were too small to read."
+   ],
+   "c05": [
+    "My children loved handling the replica pots. The lighting on the carved slab was beautiful.",
+    "I should add what happened afterwards. Staff explained the loom weights very clearly. My children loved handling the replica pots."
+   ],
+   "c06": [
+    "The lift was out of order and nobody told us. The audio guide stopped working twice.",
+    "That said, my view changed by the end. The lift was out of order and nobody told us. Several labels were too small to read."
+   ]
+  },
+  "id": 1009,
+  "kind": "missing",
+  "limit": null,
+  "place": "a railway museum"
+ },
+ {
+  "bad": "c03",
+  "docs": {
+   "c01": [
+    "Staff explained the loom weights very clearly. The lighting on the carved slab was beautiful.",
+    "That said, my view changed by the end. The cafe queue took most of our hour. The audio guide stopped working twice."
+   ],
+   "c02": [
+    "The audio guide stopped working twice. Several labels were too small to read.",
+    "That said, my view changed by the end. The audio guide stopped working twice. The lift was out of order and nobody told us."
+   ],
+   "c03": [
+    "The audio guide stopped working twice. The cafe queue took most of our hour.",
+    "I should add what happened afterwards. The bone flute case held my attention for a long while. Staff explained the loom weights very clearly."
+   ],
+   "c04": [
+    "The bone flute case held my attention for a long while. Staff explained the loom weights very clearly.",
+    "One more thing, which matters more to me. The audio guide stopped working twice. The cafe queue took most of our hour."
+   ],
+   "c05": [
+    "The cafe queue took most of our hour. The lift was out of order and nobody told us.",
+    "I should add what happened afterwards. Several labels were too small to read. The audio guide stopped working twice."
+   ],
+   "c06": [
+    "The cafe queue took most of our hour. Several labels were too small to read.",
+    "That said, my view changed by the end. Several labels were too small to read. The audio guide stopped working twice."
+   ]
+  },
+  "id": 1010,
+  "kind": "limit",
+  "limit": 18,
+  "place": "a castle"
+ },
+ {
+  "bad": "c06",
+  "docs": {
+   "c01": [
+    "The bone flute case held my attention for a long while. My children loved handling the replica pots.",
+    "Looking back, though, that coloured the day less than I expected. Several labels were too small to read. The audio guide stopped working twice."
+   ],
+   "c02": [
+    "The audio guide stopped working twice. The cafe queue took most of our hour.",
+    "One more thing, which matters more to me. The cafe queue took most of our hour. The lift was out of order and nobody told us."
+   ],
+   "c03": [
+    "The bone flute case held my attention for a long while. My children loved handling the replica pots.",
+    "That said, my view changed by the end. The audio guide stopped working twice. The lift was out of order and nobody told us."
+   ],
+   "c04": [
+    "My children loved handling the replica pots. The bone flute case held my attention for a long while.",
+    "I should add what happened afterwards. Several labels were too small to read. The audio guide stopped working twice."
+   ],
+   "c05": [
+    "The lighting on the carved slab was beautiful. The bone flute case held my attention for a long while.",
+    "I should add what happened afterwards. The cafe queue took most of our hour. The lift was out of order and nobody told us."
+   ],
+   "c06": [
+    "The cafe queue took most of our hour. Several labels were too small to read.",
+    "I should add what happened afterwards. The lighting on the carved slab was beautiful. Staff explained the loom weights very clearly."
+   ]
+  },
+  "id": 1011,
+  "kind": "unreadable",
+  "limit": null,
+  "place": "a geology gallery"
+ },
+ {
+  "bad": "c06",
+  "docs": {
+   "c01": [
+    "The cafe queue took most of our hour. The audio guide stopped working twice.",
+    "Looking back, though, that coloured the day less than I expected. Several labels were too small to read. The cafe queue took most of our hour."
+   ],
+   "c02": [
+    "My children loved handling the replica pots. The bone flute case held my attention for a long while.",
+    "Looking back, though, that coloured the day less than I expected. Several labels were too small to read. The audio guide stopped working twice."
+   ],
+   "c03": [
+    "Several labels were too small to read. The audio guide stopped working twice.",
+    "That said, my view changed by the end. The lighting on the carved slab was beautiful. Staff explained the loom weights very clearly."
+   ],
+   "c04": [
+    "The bone flute case held my attention for a long while. The lighting on the carved slab was beautiful.",
+    "That said, my view changed by the end. Several labels were too small to read. The cafe queue took most of our hour."
+   ],
+   "c05": [
+    "The lighting on the carved slab was beautiful. Staff explained the loom weights very clearly.",
+    "That said, my view changed by the end. The audio guide stopped working twice. The cafe queue took most of our hour."
+   ],
+   "c06": [
+    "My children loved handling the replica pots. Staff explained the loom weights very clearly.",
+    "Looking back, though, that coloured the day less than I expected. My children loved handling the replica pots. Staff explained the loom weights very clearly."
+   ]
+  },
+  "id": 1012,
+  "kind": "missing",
+  "limit": null,
+  "place": "a textile museum"
+ },
+ {
+  "bad": "c01",
+  "docs": {
+   "c01": [
+    "The bone flute case held my attention for a long while. The lighting on the carved slab was beautiful.",
+    "That said, my view changed by the end. Several labels were too small to read. The audio guide stopped working twice."
+   ],
+   "c02": [
+    "The audio guide stopped working twice. Several labels were too small to read.",
+    "One more thing, which matters more to me. The audio guide stopped working twice. The lift was out of order and nobody told us."
+   ],
+   "c03": [
+    "The lighting on the carved slab was beautiful. My children loved handling the replica pots.",
+    "Looking back, though, that coloured the day less than I expected. The lift was out of order and nobody told us. The cafe queue took most of our hour."
+   ],
+   "c04": [
+    "The lift was out of order and nobody told us. The audio guide stopped working twice.",
+    "One more thing, which matters more to me. The bone flute case held my attention for a long while. The lighting on the carved slab was beautiful."
+   ],
+   "c05": [
+    "The lighting on the carved slab was beautiful. Staff explained the loom weights very clearly.",
+    "Looking back, though, that coloured the day less than I expected. The bone flute case held my attention for a long while. Staff explained the loom weights very clearly."
+   ],
+   "c06": [
+    "Staff explained the loom weights very clearly. My children loved handling the replica pots.",
+    "That said, my view changed by the end. Staff explained the loom weights very clearly. The lighting on the carved slab was beautiful."
+   ]
+  },
+  "id": 1013,
+  "kind": "limit",
+  "limit": 18,
+  "place": "a castle"
+ },
+ {
+  "bad": "c06",
+  "docs": {
+   "c01": [
+    "The lighting on the carved slab was beautiful. Staff explained the loom weights very clearly.",
+    "I should add what happened afterwards. The bone flute case held my attention for a long while. The lighting on the carved slab was beautiful."
+   ],
+   "c02": [
+    "My children loved handling the replica pots. Staff explained the loom weights very clearly.",
+    "That said, my view changed by the end. Several labels were too small to read. The lift was out of order and nobody told us."
+   ],
+   "c03": [
+    "The audio guide stopped working twice. The lift was out of order and nobody told us.",
+    "That said, my view changed by the end. The lighting on the carved slab was beautiful. Staff explained the loom weights very clearly."
+   ],
+   "c04": [
+    "The audio guide stopped working twice. The cafe queue took most of our hour.",
+    "One more thing, which matters more to me. Staff explained the loom weights very clearly. My children loved handling the replica pots."
+   ],
+   "c05": [
+    "The bone flute case held my attention for a long while. The lighting on the carved slab was beautiful.",
+    "That said, my view changed by the end. Several labels were too small to read. The lift was out of order and nobody told us."
+   ],
+   "c06": [
+    "My children loved handling the replica pots. The bone flute case held my attention for a long while.",
+    "Looking back, though, that coloured the day less than I expected. The lighting on the carved slab was beautiful. Staff explained the loom weights very clearly."
+   ]
+  },
+  "id": 1014,
+  "kind": "unreadable",
+  "limit": null,
+  "place": "a textile museum"
+ }
+]
