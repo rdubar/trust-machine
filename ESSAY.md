@@ -85,7 +85,7 @@ The use of computers or AI does not absolve humans of responsibility. We suggest
 
 **The Horizon lesson.** English criminal law has "the common law presumption that a computer was operating correctly unless there is evidence to the contrary" (Ministry of Justice, 2025). In the civil case *Bates v Post Office Ltd (No 6)* (2019), the High Court found "multiple bugs, errors and defects" in Horizon, the Post Office's accounting system, and a record that could be changed without trace. Sub-postmasters had to show the computer was wrong. A sealed record, with every change attributed, can assist here (although it cannot establish that all relevant events were recorded).
 
-The law of England and Wales already presumes the date and integrity of a record carrying a qualified electronic time stamp (eIDAS Art. 41, as retained), and a certified business record can be received without further proof (Civil Evidence Act 1995 s.9).[^law] **None of this makes a record true.** So the person who signs should be able to show three things: the checks were re-run by someone other than the producer; what the checks could not show was named in advance; and they approved, approved with qualifications, or declined. That is a record of reasonable steps that does not depend on anyone having read everything. Whether a court would accept this is untested.
+The law of England and Wales already presumes the date and integrity of a record carrying a qualified electronic time stamp (eIDAS Art. 41, as it applies in the UK), and a certified business record can be received without further proof (Civil Evidence Act 1995 s.9).[^law] **None of this makes a record true.** So the person who signs should be able to show three things: the checks were re-run by someone other than the producer; what the checks could not show was named in advance; and they approved, approved with qualifications, or declined. That is a record of reasonable steps that does not depend on anyone having read everything. Whether a court would accept this is untested.
 
 ## Limits
 
@@ -114,7 +114,7 @@ Agent work has outrun human attention. Approvals should not rest on text nobody 
 
 [^baker]: Senator Howard Baker's question to the Senate Watergate committee, June 1973: "What did the president know, and when did he know it?"
 
-[^law]: Civil Evidence Act 1995 s.9; Regulation (EU) No 910/2014 (eIDAS), Art. 41(2), as retained in UK law. A court can disapply s.9 (s.9(5)), and a time stamp presumes date and integrity, not truth or completeness. The Civil Evidence Act also lets a court weigh "whether the original statement was made contemporaneously" (s.4(2)(b)).
+[^law]: Civil Evidence Act 1995 s.9 (England and Wales); Regulation (EU) No 910/2014 (eIDAS), Art. 41(2), as it applies in the UK. A court can disapply s.9 (s.9(5)), and a time stamp presumes date and integrity, not truth or completeness. The Civil Evidence Act also lets a court weigh "whether the original statement was made contemporaneously" (s.4(2)(b)).
 
 ### Sources
 
