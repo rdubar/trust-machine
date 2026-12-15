@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" seed="7" result="n"/>
+      <feColorMatrix type="saturate" values="0"/>
+    </filter>
+  </defs>
+
+  <!-- paper -->
+  <rect width="1200" height="630" fill="#ede3cc"/>
+
+  <!-- sun -->
+  <circle cx="610" cy="300" r="235" fill="#c9412b"/>
+  <circle cx="610" cy="300" r="235" fill="none" stroke="#1b1b1b" stroke-width="3" stroke-dasharray="2 10"/>
+
+  <!-- ground and cracked foundation -->
+  <rect x="0" y="566" width="1200" height="64" fill="#2c5f63"/>
+  <rect x="440" y="552" width="360" height="22" fill="#1b1b1b"/>
+  <path d="M520,552 l18,10 -12,6 20,8 M700,552 l-14,9 16,5 -10,10 M612,552 l6,22" stroke="#ede3cc" stroke-width="3" fill="none"/>
+
+  <!-- the machine, leaning: it has torn itself loose -->
+  <g transform="rotate(-6 620 552)">
+    <!-- feet -->
+    <path d="M505,552 L530,520 L570,520 L590,552 Z" fill="#1b1b1b"/>
+    <path d="M650,552 L670,520 L710,520 L735,552 Z" fill="#1b1b1b"/>
+
+    <!-- storey 1 -->
+    <rect x="490" y="455" width="260" height="68" fill="#1b1b1b"/>
+    <g fill="#ede3cc"><circle cx="540" cy="489" r="20"/><circle cx="620" cy="489" r="20"/><circle cx="700" cy="489" r="20"/></g>
+    <g stroke="#c9412b" stroke-width="4" stroke-linecap="round">
+      <line x1="540" y1="489" x2="552" y2="476"/><line x1="620" y1="489" x2="606" y2="478"/><line x1="700" y1="489" x2="704" y2="471"/>
+    </g>
+
+    <!-- storey 2 -->
+    <rect x="510" y="398" width="220" height="57" fill="#2c5f63"/>
+    <g fill="#ede3cc"><circle cx="522" cy="410" r="4"/><circle cx="718" cy="410" r="4"/><circle cx="522" cy="443" r="4"/><circle cx="718" cy="443" r="4"/></g>
+    <g fill="#d9a521"><rect x="545" y="414" width="30" height="26"/><rect x="590" y="414" width="30" height="26"/><rect x="635" y="414" width="30" height="26"/><rect x="680" y="414" width="22" height="26"/></g>
+
+    <!-- storey 3 -->
+    <rect x="498" y="345" width="244" height="53" fill="#d9a521"/>
+    <g fill="#1b1b1b"><rect x="515" y="358" width="12" height="28"/><rect x="535" y="364" width="12" height="22"/><rect x="555" y="354" width="12" height="32"/><rect x="575" y="368" width="12" height="18"/><rect x="595" y="358" width="12" height="28"/></g>
+    <circle cx="690" cy="371" r="17" fill="#1b1b1b"/><circle cx="690" cy="371" r="7" fill="#c9412b"/>
+
+    <!-- storey 4 -->
+    <rect x="522" y="292" width="196" height="53" fill="#1b1b1b"/>
+    <path d="M532,318 l12,-12 12,12 12,-12 12,12 12,-12 12,12 12,-12 12,12 12,-12 12,12 12,-12 12,12 12,-12 12,12" stroke="#d9a521" stroke-width="4" fill="none"/>
+
+    <!-- storey 5 -->
+    <rect x="535" y="244" width="170" height="48" fill="#2c5f63"/>
+    <g fill="#ede3cc"><circle cx="560" cy="268" r="9"/><circle cx="590" cy="268" r="9"/><circle cx="620" cy="268" r="9"/><circle cx="650" cy="268" r="9"/><circle cx="680" cy="268" r="9"/></g>
+    <g fill="#1b1b1b"><circle cx="560" cy="268" r="3"/><circle cx="590" cy="268" r="3"/><circle cx="620" cy="268" r="3"/><circle cx="650" cy="268" r="3"/><circle cx="680" cy="268" r="3"/></g>
+
+    <!-- storey 6: the display -->
+    <rect x="520" y="180" width="200" height="64" fill="#ede3cc" stroke="#1b1b1b" stroke-width="6"/>
+    <text x="620" y="228" font-family="Courier New, Courier, monospace" font-weight="700" font-size="44" fill="#1b1b1b" text-anchor="middle">2+2=7</text>
+
+    <!-- storey 7 -->
+    <rect x="555" y="134" width="130" height="46" fill="#1b1b1b"/>
+    <circle cx="590" cy="157" r="11" fill="#c9412b"/><circle cx="650" cy="157" r="11" fill="#c9412b"/>
+    <g fill="#1b1b1b"><circle cx="593" cy="157" r="4"/><circle cx="647" cy="157" r="4"/></g>
+
+    <!-- storey 8 -->
+    <rect x="575" y="98" width="90" height="36" fill="#2c5f63"/>
+    <rect x="590" y="110" width="60" height="10" fill="#d9a521"/>
+
+    <!-- antenna -->
+    <line x1="620" y1="98" x2="620" y2="52" stroke="#1b1b1b" stroke-width="5"/>
+    <circle cx="620" cy="46" r="9" fill="#d9a521" stroke="#1b1b1b" stroke-width="3"/>
+    <path d="M598,40 l-14,-10 6,-2 -16,-12 M642,40 l14,-10 -6,-2 16,-12" stroke="#1b1b1b" stroke-width="3" fill="none"/>
+  </g>
+
+  <!-- shout -->
+  <path d="M790,70 L835,95 L860,58 L880,98 L930,80 L912,118 L965,132 L915,150 L935,192 L882,170 L860,210 L842,168 L792,182 L815,145 L772,122 L818,108 Z" fill="#ede3cc" stroke="#1b1b1b" stroke-width="4"/>
+  <text x="866" y="145" font-family="Futura, Helvetica, Arial, sans-serif" font-weight="700" font-size="25" fill="#c9412b" text-anchor="middle">SEVEN!</text>
+
+  <!-- Trurl, small, looking up -->
+  <g transform="translate(250 0)">
+    <line x1="-14" y1="545" x2="-20" y2="566" stroke="#1b1b1b" stroke-width="7" stroke-linecap="round"/>
+    <line x1="14" y1="545" x2="22" y2="566" stroke="#1b1b1b" stroke-width="7" stroke-linecap="round"/>
+    <rect x="-26" y="480" width="52" height="68" rx="4" fill="#d9a521" stroke="#1b1b1b" stroke-width="3"/>
+    <circle cx="0" cy="505" r="8" fill="#c9412b"/>
+    <line x1="26" y1="492" x2="62" y2="458" stroke="#1b1b1b" stroke-width="7" stroke-linecap="round"/>
+    <line x1="-26" y1="492" x2="-46" y2="528" stroke="#1b1b1b" stroke-width="7" stroke-linecap="round"/>
+    <rect x="-20" y="440" width="40" height="38" rx="3" fill="#ede3cc" stroke="#1b1b1b" stroke-width="3" transform="rotate(-12 0 459)"/>
+    <circle cx="-6" cy="456" r="4" fill="#1b1b1b"/><circle cx="10" cy="453" r="4" fill="#1b1b1b"/>
+    <line x1="-4" y1="440" x2="-10" y2="420" stroke="#1b1b1b" stroke-width="3"/>
+    <circle cx="-11" cy="417" r="5" fill="#c9412b"/>
+  </g>
+
+  <!-- lettering -->
+  <text x="60" y="118" font-family="Futura, Helvetica, Arial, sans-serif" font-weight="700" font-size="58" fill="#1b1b1b" letter-spacing="4">TRURL'S</text>
+  <text x="60" y="178" font-family="Futura, Helvetica, Arial, sans-serif" font-weight="700" font-size="58" fill="#1b1b1b" letter-spacing="4">MACHINE</text>
+  <rect x="62" y="196" width="250" height="5" fill="#c9412b"/>
+  <text x="60" y="230" font-family="Futura, Helvetica, Arial, sans-serif" font-size="17" fill="#1b1b1b" letter-spacing="2">AFTER STANISŁAW LEM</text>
+
+  <!-- grain over everything -->
+  <rect width="1200" height="630" filter="url(#grain)" opacity="0.16" style="mix-blend-mode:multiply"/>
+</svg>

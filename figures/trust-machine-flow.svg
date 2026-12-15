@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" font-family="Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#33415c"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="630" fill="#faf8f3"/>
+
+  <!-- Title -->
+  <text x="40" y="56" font-size="34" font-weight="700" fill="#1d2b45">The Trust Machine</text>
+  <text x="40" y="88" font-size="17" fill="#4a5568">Humans give purpose, direction, taste and authority. Verification is automated and auditable.</text>
+
+  <!-- Lane tags -->
+  <text x="165" y="150" font-size="13" font-weight="700" fill="#b26b00" text-anchor="middle" letter-spacing="2">HUMAN</text>
+  <text x="600" y="150" font-size="13" font-weight="700" fill="#2b5c8a" text-anchor="middle" letter-spacing="2">MACHINE</text>
+  <text x="1035" y="150" font-size="13" font-weight="700" fill="#b26b00" text-anchor="middle" letter-spacing="2">HUMAN</text>
+
+  <!-- Box 1: standard -->
+  <rect x="40" y="162" width="250" height="150" rx="12" fill="#fff4e0" stroke="#d99a2b" stroke-width="2"/>
+  <text x="60" y="194" font-size="19" font-weight="700" fill="#1d2b45">1. The standard</text>
+  <text x="60" y="224" font-size="15" fill="#33415c">Set by a person</text>
+  <text x="60" y="246" font-size="15" fill="#33415c">Sealed before work starts</text>
+  <rect x="60" y="264" width="150" height="30" rx="15" fill="#d99a2b"/>
+  <text x="135" y="284" font-size="14" font-weight="700" fill="#fff" text-anchor="middle"># hash + time</text>
+
+  <!-- Box 2: agent -->
+  <rect x="330" y="162" width="250" height="150" rx="12" fill="#e8f0f8" stroke="#2b5c8a" stroke-width="2"/>
+  <text x="350" y="194" font-size="19" font-weight="700" fill="#1d2b45">2. The agent works</text>
+  <text x="350" y="224" font-size="15" fill="#33415c">Declares every deviation</text>
+  <text x="350" y="246" font-size="15" fill="#33415c">Can push back on</text>
+  <text x="350" y="266" font-size="15" fill="#33415c">a faulty standard</text>
+  <text x="350" y="294" font-size="13" font-style="italic" fill="#6b7a90">Never signs its own work</text>
+
+  <!-- Box 3: checks -->
+  <rect x="620" y="162" width="250" height="150" rx="12" fill="#e8f0f8" stroke="#2b5c8a" stroke-width="2"/>
+  <text x="640" y="194" font-size="19" font-weight="700" fill="#1d2b45">3. The checks</text>
+  <text x="640" y="224" font-size="15" fill="#33415c">Re-run by someone else</text>
+  <text x="640" y="246" font-size="15" fill="#33415c">Random sample, checkable</text>
+  <text x="640" y="274" font-size="15" font-weight="700" fill="#1d2b45">+ a named list of what</text>
+  <text x="640" y="294" font-size="15" font-weight="700" fill="#1d2b45">the checks can't show</text>
+
+  <!-- Box 4: decision -->
+  <rect x="910" y="162" width="250" height="150" rx="12" fill="#fff4e0" stroke="#d99a2b" stroke-width="2"/>
+  <text x="930" y="194" font-size="19" font-weight="700" fill="#1d2b45">4. A person decides</text>
+  <rect x="930" y="208" width="210" height="28" rx="14" fill="#2f7d4f"/>
+  <text x="1035" y="227" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">Approve</text>
+  <rect x="930" y="242" width="210" height="28" rx="14" fill="#c98a1b"/>
+  <text x="1035" y="261" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">Approve with qualifications</text>
+  <rect x="930" y="276" width="210" height="28" rx="14" fill="#a33a3a"/>
+  <text x="1035" y="295" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">Decline</text>
+
+  <!-- Main arrows -->
+  <line x1="292" y1="237" x2="326" y2="237" stroke="#33415c" stroke-width="2.5" marker-end="url(#arr)"/>
+  <line x1="582" y1="237" x2="616" y2="237" stroke="#33415c" stroke-width="2.5" marker-end="url(#arr)"/>
+  <line x1="872" y1="237" x2="906" y2="237" stroke="#33415c" stroke-width="2.5" marker-end="url(#arr)"/>
+
+  <!-- Deviation lane -->
+  <line x1="455" y1="314" x2="455" y2="368" stroke="#a33a3a" stroke-width="2.5" stroke-dasharray="6 4" marker-end="url(#arr)"/>
+  <rect x="330" y="372" width="540" height="84" rx="12" fill="#fbecec" stroke="#a33a3a" stroke-width="2"/>
+  <text x="350" y="400" font-size="17" font-weight="700" fill="#7a2020">Deviation or pushback</text>
+  <text x="350" y="424" font-size="15" fill="#33415c">Declared at the time → sealed → routed by risk</text>
+  <text x="350" y="445" font-size="15" fill="#33415c">Minor: logged.  Material: held for a person to rule on.</text>
+  <path d="M872,414 L1035,414 L1035,316" fill="none" stroke="#a33a3a" stroke-width="2.5" stroke-dasharray="6 4" marker-end="url(#arr)"/>
+
+  <!-- Sealed record ribbon -->
+  <rect x="40" y="496" width="1120" height="56" rx="10" fill="#1d2b45"/>
+  <text x="60" y="530" font-size="17" font-weight="700" fill="#ffd27a">Sealed record</text>
+  <text x="200" y="530" font-size="16" fill="#e6ebf2">Every step hashed and time-stamped, so any later change shows</text>
+  <g font-size="14" font-weight="700" fill="#1d2b45" text-anchor="middle">
+    <circle cx="905" cy="524" r="15" fill="#ffd27a"/><text x="905" y="529">#</text>
+    <line x1="920" y1="524" x2="950" y2="524" stroke="#ffd27a" stroke-width="3"/>
+    <circle cx="965" cy="524" r="15" fill="#ffd27a"/><text x="965" y="529">#</text>
+    <line x1="980" y1="524" x2="1010" y2="524" stroke="#ffd27a" stroke-width="3"/>
+    <circle cx="1025" cy="524" r="15" fill="#ffd27a"/><text x="1025" y="529">#</text>
+    <line x1="1040" y1="524" x2="1070" y2="524" stroke="#ffd27a" stroke-width="3"/>
+    <circle cx="1085" cy="524" r="15" fill="#ffd27a"/><text x="1085" y="529">#</text>
+    <line x1="1100" y1="524" x2="1130" y2="524" stroke="#ffd27a" stroke-width="3"/>
+  </g>
+
+  <!-- Footer -->
+  <text x="40" y="596" font-size="15" font-style="italic" fill="#4a5568">No acceptance rests on the agent's word. Hashes prove integrity, not truth.</text>
+  <text x="1160" y="596" font-size="13" fill="#8a94a6" text-anchor="end">github.com/rdubar/trust-machine</text>
+</svg>
