@@ -61,6 +61,10 @@ def check_seals():
 
 
 def main():
+    if not (HERE / "results" / "ledger.jsonl").exists():
+        print("Run data not found: study/results/ is missing, so no claim can be checked yet.")
+        print("The run data is not published yet; see README.md, 'Run data'.")
+        sys.exit(2)
     bad = 0
     for line in (HERE / "REPORT-INPUTS.sha256").read_text().splitlines():
         want, name = line.split(maxsplit=1)

@@ -21,7 +21,7 @@ It checks the SHA-256 of every input and seal, re-runs the analysis commands, an
 
 ## Run data
 
-The model runs (`study/results/`, about 135 MB) are to be attached to the GitHub release as `results.tar.gz`; unpack it inside `study/`. The benchmark inputs (`study/data/`) are not included: see DATA.md for where to get them and how to check them against our hashes.
+**Not published yet.** The model runs (`study/results/`, about 135 MB) quote benchmark task text, so they wait on a licence question. When released they will be attached to a GitHub release as `results.tar.gz`, to unpack inside `study/`. Until then the verifier stops with a message, and the unit tests that need the benchmark inputs are skipped (`cd study && python3 -m pytest`). The benchmark inputs (`study/data/`) are not included: see DATA.md for where to get them and how to check them against our hashes.
 
 ## What this does not show
 
