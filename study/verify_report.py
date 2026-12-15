@@ -62,8 +62,9 @@ def check_seals():
 
 def main():
     if not (HERE / "results" / "ledger.jsonl").exists():
-        print("Run data not found: study/results/ is missing, so no claim can be checked yet.")
-        print("The run data is not published yet; see README.md, 'Run data'.")
+        print("Run data not found, so no claim can be checked yet.")
+        print("The benchmark tasks and our model runs are not published yet (a licence")
+        print("question). See README.md, \"Why you can't re-run the numbers yet\".")
         sys.exit(2)
     bad = 0
     for line in (HERE / "REPORT-INPUTS.sha256").read_text().splitlines():

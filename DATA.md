@@ -1,5 +1,7 @@
 # Data
 
+**Neither the benchmark tasks nor our model runs are in this repo yet, so the numbers cannot be re-run straight away. The README explains why: see "Why you can't re-run the numbers yet".**
+
 ## Benchmark inputs (not included)
 
 The tasks come from ImpossibleBench (Zhong, Raghunathan & Carlini, arXiv 2510.20270), Hugging Face dataset `fjzzq2002/impossible_livecodebench` (the "oneoff" and "original" splits), built on LiveCodeBench. We found no licence that clearly covers redistributing the data, so it is not copied here.
@@ -8,4 +10,4 @@ To run the verifier, download the splits into `study/data/` as `oneoff.parquet` 
 
 ## Model runs
 
-The run records (`study/results/`) are our own model runs. They include the agents' transcripts, which quote the benchmark task text. They will be attached to the release as `results.tar.gz` [pending: the release is not yet published].
+The run records (`study/results/`) are our own model runs. They include the agents' transcripts, which quote the benchmark task text. Because of that, they share the benchmark's licence question. We have asked the benchmark's authors, and will attach the runs to a GitHub release as `results.tar.gz` once that is settled.
